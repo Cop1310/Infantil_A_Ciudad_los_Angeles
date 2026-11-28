@@ -18,19 +18,19 @@
      "pts": 30
     },
     {
-     "dg": 13,
+     "dg": 15,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000038321_GetAttachment.jpg",
-     "g": 7,
-     "gc": 11,
-     "gf": 24,
+     "g": 8,
+     "gc": 12,
+     "gf": 27,
      "id": "526135",
      "nombre": "Esc. Mun. Fut. Villarejo A",
      "nuestro": false,
      "p": 2,
-     "pj": 9,
+     "pj": 10,
      "pos": 2,
-     "pts": 21
+     "pts": 24
     },
     {
      "dg": 9,
@@ -49,18 +49,18 @@
     },
     {
      "dg": 26,
-     "e": 1,
+     "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258054_adepo.png",
      "g": 6,
-     "gc": 12,
-     "gf": 38,
+     "gc": 13,
+     "gf": 39,
      "id": "1692",
      "nombre": "Adepo Palomeras A",
      "nuestro": false,
      "p": 2,
-     "pj": 9,
+     "pj": 10,
      "pos": 4,
-     "pts": 19
+     "pts": 20
     },
     {
      "dg": 13,
@@ -79,18 +79,18 @@
     },
     {
      "dg": 9,
-     "e": 2,
+     "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011114701_00100_0011100932_Fundaci_n_1.png",
      "g": 5,
-     "gc": 10,
-     "gf": 19,
+     "gc": 11,
+     "gf": 20,
      "id": "13613759",
      "nombre": "Fundacion Leganes C",
      "nuestro": false,
      "p": 2,
-     "pj": 9,
+     "pj": 10,
      "pos": 6,
-     "pts": 17
+     "pts": 18
     },
     {
      "dg": 12,
@@ -183,17 +183,17 @@
      "pts": 10
     },
     {
-     "dg": -17,
+     "dg": -19,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012219483_navbarApp.png",
      "g": 2,
-     "gc": 28,
-     "gf": 11,
+     "gc": 31,
+     "gf": 12,
      "id": "2786",
      "nombre": "Udmelidaolimpia - Madrid City Vallecas A",
      "nuestro": false,
-     "p": 6,
-     "pj": 9,
+     "p": 7,
+     "pj": 10,
      "pos": 13,
      "pts": 7
     },
