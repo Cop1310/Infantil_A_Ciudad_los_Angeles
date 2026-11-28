@@ -33,17 +33,17 @@
      "pts": 24
     },
     {
-     "dg": 9,
+     "dg": 6,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011206462_fundacion_esc.jpg",
      "g": 7,
-     "gc": 10,
+     "gc": 13,
      "gf": 19,
      "id": "1031993",
      "nombre": "Fundacion Rayo Vallecano C",
      "nuestro": false,
-     "p": 2,
-     "pj": 9,
+     "p": 3,
+     "pj": 10,
      "pos": 3,
      "pts": 21
     },
@@ -63,6 +63,21 @@
      "pts": 20
     },
     {
+     "dg": 15,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014345715_1ESC_S.D._DEL_POZO.png",
+     "g": 6,
+     "gc": 15,
+     "gf": 30,
+     "id": "846631",
+     "nombre": "Club Seccion Deportiva del Pozo A",
+     "nuestro": false,
+     "p": 3,
+     "pj": 10,
+     "pos": 5,
+     "pts": 19
+    },
+    {
      "dg": 13,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
@@ -74,7 +89,7 @@
      "nuestro": false,
      "p": 3,
      "pj": 10,
-     "pos": 5,
+     "pos": 6,
      "pts": 19
     },
     {
@@ -89,23 +104,8 @@
      "nuestro": false,
      "p": 2,
      "pj": 10,
-     "pos": 6,
-     "pts": 18
-    },
-    {
-     "dg": 12,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014345715_1ESC_S.D._DEL_POZO.png",
-     "g": 5,
-     "gc": 15,
-     "gf": 27,
-     "id": "846631",
-     "nombre": "Club Seccion Deportiva del Pozo A",
-     "nuestro": false,
-     "p": 3,
-     "pj": 9,
      "pos": 7,
-     "pts": 16
+     "pts": 18
     },
     {
      "dg": 6,
