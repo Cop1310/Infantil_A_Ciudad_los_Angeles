@@ -1,11 +1,11 @@
 {
-  "generado": "2026-11-29 15:02",
+  "generado": "2026-11-29 18:26",
   "desde": "2026-11-28",
   "hasta": "2026-11-29",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 28/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Infantil Grupo 5\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(16º)* *_Ciudad de los Ángeles A_* - *(10º)* Escuela de Futbol Arganda A",
   "resultados_desde": "2026-11-28",
   "resultados_hasta": "2026-11-29",
-  "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 28/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Infantil Grupo 5\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n🔴 *_Ciudad de los Ángeles A_* — *1*\n🟢 *_Escuela de Futbol Arganda A_* — *7*",
+  "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 28/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Infantil Grupo 5\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n🔴 *_Ciudad de los Ángeles A_* — *1*\n⚽ 43' MARIO CARRETERO DE CIEN\n🟨 19' ABEL BARTOLOMÉ CEJAS\n🟨 55' ADRIAN ORTIZ PEÑA\n🟢 *_Escuela de Futbol Arganda A_* — *7*\n⚽ 20' ADRIÁN SÁNCHEZ GONZÁLEZ\n⚽ 34' ERIK CORDON GARCIA\n⚽ 35' IZAN MARTINEZ BALDONADO\n⚽ 49' ADRIÁN SÁNCHEZ GONZÁLEZ\n⚽ 56' GABRIEL MARTIN LANDA\n⚽ 65' IZAN MARTINEZ BALDONADO\n⚽ 68' ARES HERNANDEZ PEREZ\n🟨 30' ARES HERNANDEZ PEREZ\n🟨 61' ADRIÁN SÁNCHEZ GONZÁLEZ",
   "sin_partido": [],
   "sin_calendario": [],
   "errores": [],
@@ -242,7 +242,7 @@
     {
       "sabado": "2026-11-28",
       "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 28/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Infantil Grupo 5\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(16º)* *_Ciudad de los Ángeles A_* - *(10º)* Escuela de Futbol Arganda A",
-      "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 28/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Infantil Grupo 5\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n🔴 *_Ciudad de los Ángeles A_* — *1*\n🟢 *_Escuela de Futbol Arganda A_* — *7*"
+      "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 28/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Infantil Grupo 5\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n🔴 *_Ciudad de los Ángeles A_* — *1*\n⚽ 43' MARIO CARRETERO DE CIEN\n🟨 19' ABEL BARTOLOMÉ CEJAS\n🟨 55' ADRIAN ORTIZ PEÑA\n🟢 *_Escuela de Futbol Arganda A_* — *7*\n⚽ 20' ADRIÁN SÁNCHEZ GONZÁLEZ\n⚽ 34' ERIK CORDON GARCIA\n⚽ 35' IZAN MARTINEZ BALDONADO\n⚽ 49' ADRIÁN SÁNCHEZ GONZÁLEZ\n⚽ 56' GABRIEL MARTIN LANDA\n⚽ 65' IZAN MARTINEZ BALDONADO\n⚽ 68' ARES HERNANDEZ PEREZ\n🟨 30' ARES HERNANDEZ PEREZ\n🟨 61' ADRIÁN SÁNCHEZ GONZÁLEZ"
     },
     {
       "sabado": "2026-12-12",
@@ -1195,8 +1195,102 @@
             1,
             7
           ],
-          "goles": [],
-          "tarjetas": []
+          "goles": [
+            {
+              "minuto": 43,
+              "jugador": "MARIO CARRETERO DE CIEN",
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 20,
+              "jugador": "ADRIÁN SÁNCHEZ GONZÁLEZ",
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 34,
+              "jugador": "ERIK CORDON GARCIA",
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 35,
+              "jugador": "IZAN MARTINEZ BALDONADO",
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 49,
+              "jugador": "ADRIÁN SÁNCHEZ GONZÁLEZ",
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 56,
+              "jugador": "GABRIEL MARTIN LANDA",
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 65,
+              "jugador": "IZAN MARTINEZ BALDONADO",
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 68,
+              "jugador": "ARES HERNANDEZ PEREZ",
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            }
+          ],
+          "tarjetas": [
+            {
+              "minuto": 19,
+              "jugador": "ABEL BARTOLOMÉ CEJAS",
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "tipo": "amarilla",
+              "lado": "local"
+            },
+            {
+              "minuto": 55,
+              "jugador": "ADRIAN ORTIZ PEÑA",
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "tipo": "amarilla",
+              "lado": "local"
+            },
+            {
+              "minuto": 30,
+              "jugador": "ARES HERNANDEZ PEREZ",
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "tipo": "amarilla",
+              "lado": "visitante"
+            },
+            {
+              "minuto": 61,
+              "jugador": "ADRIÁN SÁNCHEZ GONZÁLEZ",
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "tipo": "amarilla",
+              "lado": "visitante"
+            }
+          ]
         }
       ]
     },
@@ -1815,25 +1909,25 @@
         },
         {
           "pos": 8,
-          "id": "2730",
-          "nombre": "Union Deportiva la Poveda A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010913564_logo_poveda.jpg",
-          "pj": 9,
-          "g": 4,
-          "e": 2,
-          "p": 3,
-          "gf": 23,
-          "gc": 17,
-          "dg": 6,
-          "pts": 14
-        },
-        {
-          "pos": 9,
           "id": "1549",
           "nombre": "Escuela de Futbol Arganda A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040925_EF_Arganda_3526.jpg",
+          "pj": 10,
+          "g": 4,
+          "e": 2,
+          "p": 4,
+          "gf": 23,
+          "gc": 18,
+          "dg": 5,
+          "pts": 14
+        },
+        {
+          "pos": 9,
+          "id": "2730",
+          "nombre": "Union Deportiva la Poveda A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010913564_logo_poveda.jpg",
           "pj": 10,
           "g": 4,
           "e": 2,
@@ -1860,6 +1954,21 @@
         },
         {
           "pos": 11,
+          "id": "1031681",
+          "nombre": "Santiago Apóstol Villaverde A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
+          "pj": 10,
+          "g": 4,
+          "e": 1,
+          "p": 5,
+          "gf": 17,
+          "gc": 22,
+          "dg": -5,
+          "pts": 13
+        },
+        {
+          "pos": 12,
           "id": "6238195",
           "nombre": "Inter Promesas B",
           "nuestro": false,
@@ -1872,21 +1981,6 @@
           "gc": 30,
           "dg": 2,
           "pts": 12
-        },
-        {
-          "pos": 12,
-          "id": "1031681",
-          "nombre": "Santiago Apóstol Villaverde A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
-          "pj": 9,
-          "g": 3,
-          "e": 1,
-          "p": 5,
-          "gf": 16,
-          "gc": 22,
-          "dg": -6,
-          "pts": 10
         },
         {
           "pos": 13,

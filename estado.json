@@ -108,21 +108,6 @@
      "pts": 18
     },
     {
-     "dg": 6,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010913564_logo_poveda.jpg",
-     "g": 4,
-     "gc": 17,
-     "gf": 23,
-     "id": "2730",
-     "nombre": "Union Deportiva la Poveda A",
-     "nuestro": false,
-     "p": 3,
-     "pj": 9,
-     "pos": 8,
-     "pts": 14
-    },
-    {
      "dg": 5,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040925_EF_Arganda_3526.jpg",
@@ -131,6 +116,21 @@
      "gf": 23,
      "id": "1549",
      "nombre": "Escuela de Futbol Arganda A",
+     "nuestro": false,
+     "p": 4,
+     "pj": 10,
+     "pos": 8,
+     "pts": 14
+    },
+    {
+     "dg": 5,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010913564_logo_poveda.jpg",
+     "g": 4,
+     "gc": 18,
+     "gf": 23,
+     "id": "2730",
+     "nombre": "Union Deportiva la Poveda A",
      "nuestro": false,
      "p": 4,
      "pj": 10,
@@ -153,6 +153,21 @@
      "pts": 13
     },
     {
+     "dg": -5,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
+     "g": 4,
+     "gc": 22,
+     "gf": 17,
+     "id": "1031681",
+     "nombre": "Santiago Apóstol Villaverde A",
+     "nuestro": false,
+     "p": 5,
+     "pj": 10,
+     "pos": 11,
+     "pts": 13
+    },
+    {
      "dg": 2,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012187655_ESCUDO_modified.png",
@@ -164,23 +179,8 @@
      "nuestro": false,
      "p": 6,
      "pj": 10,
-     "pos": 11,
-     "pts": 12
-    },
-    {
-     "dg": -6,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
-     "g": 3,
-     "gc": 22,
-     "gf": 16,
-     "id": "1031681",
-     "nombre": "Santiago Apóstol Villaverde A",
-     "nuestro": false,
-     "p": 5,
-     "pj": 9,
      "pos": 12,
-     "pts": 10
+     "pts": 12
     },
     {
      "dg": -19,
@@ -1184,6 +1184,72 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000040925_EF_Arganda_3526.jpg",
    "fecha": "2026-11-28",
+   "goles": [
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "MARIO CARRETERO DE CIEN",
+     "lado": "local",
+     "minuto": 43,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "ADRIÁN SÁNCHEZ GONZÁLEZ",
+     "lado": "visitante",
+     "minuto": 20,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "ERIK CORDON GARCIA",
+     "lado": "visitante",
+     "minuto": 34,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "IZAN MARTINEZ BALDONADO",
+     "lado": "visitante",
+     "minuto": 35,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "ADRIÁN SÁNCHEZ GONZÁLEZ",
+     "lado": "visitante",
+     "minuto": 49,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "GABRIEL MARTIN LANDA",
+     "lado": "visitante",
+     "minuto": 56,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "IZAN MARTINEZ BALDONADO",
+     "lado": "visitante",
+     "minuto": 65,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "ARES HERNANDEZ PEREZ",
+     "lado": "visitante",
+     "minuto": 68,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Preferente Infantil Grupo 5",
    "hora": "10:30",
    "jornada": 10,
@@ -1198,6 +1264,36 @@
    "resultado": [
     1,
     7
+   ],
+   "tarjetas": [
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "ABEL BARTOLOMÉ CEJAS",
+     "lado": "local",
+     "minuto": 19,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "ADRIAN ORTIZ PEÑA",
+     "lado": "local",
+     "minuto": 55,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "ARES HERNANDEZ PEREZ",
+     "lado": "visitante",
+     "minuto": 30,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "ADRIÁN SÁNCHEZ GONZÁLEZ",
+     "lado": "visitante",
+     "minuto": 61,
+     "tipo": "amarilla"
+    }
    ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737819/grupo/26737824/jornadas",
    "visitante": [
