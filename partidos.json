@@ -1,12 +1,14 @@
 {
-  "generado": "2026-11-29 22:38",
-  "desde": "2026-11-28",
-  "hasta": "2026-11-29",
-  "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 28/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Infantil Grupo 5\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(16º)* *_Ciudad de los Ángeles A_* - *(10º)* Escuela de Futbol Arganda A",
+  "generado": "2026-11-30 00:16",
+  "desde": "2026-12-05",
+  "hasta": "2026-12-06",
+  "texto": "",
   "resultados_desde": "2026-11-28",
   "resultados_hasta": "2026-11-29",
   "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 28/11/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *10:30h* - Preferente Infantil Grupo 5\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n🔴 *_Ciudad de los Ángeles A_* — *1*\n⚽ 43' MARIO CARRETERO DE CIEN\n🟨 19' ABEL BARTOLOMÉ CEJAS\n🟨 55' ADRIAN ORTIZ PEÑA\n🟢 *_Escuela de Futbol Arganda A_* — *7*\n⚽ 20' ADRIÁN SÁNCHEZ GONZÁLEZ\n⚽ 34' ERIK CORDON GARCIA\n⚽ 35' IZAN MARTINEZ BALDONADO\n⚽ 49' ADRIÁN SÁNCHEZ GONZÁLEZ\n⚽ 56' GABRIEL MARTIN LANDA\n⚽ 65' IZAN MARTINEZ BALDONADO\n⚽ 68' ARES HERNANDEZ PEREZ\n🟨 30' ARES HERNANDEZ PEREZ\n🟨 61' ADRIÁN SÁNCHEZ GONZÁLEZ",
-  "sin_partido": [],
+  "sin_partido": [
+    "Preferente Infantil Grupo 5"
+  ],
   "sin_calendario": [],
   "errores": [],
   "plantilla": [
