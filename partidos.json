@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-30 00:16",
+  "generado": "2026-11-30 03:58",
   "desde": "2026-12-05",
   "hasta": "2026-12-06",
   "texto": "",
@@ -248,7 +248,7 @@
     },
     {
       "sabado": "2026-12-12",
-      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Preferente Infantil Grupo 5\n📌 _Jornada 11_\n📍 Campo: Velilla de San Antonio - PVO. Municipal\n⚽ Velilla A - *_Ciudad de los Ángeles A_*",
+      "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Preferente Infantil Grupo 5\n📌 _Jornada 11_\n📍 Campo: Velilla de San Antonio - PVO. Municipal\n⚽ *(1º)* Velilla A - *(16º)* *_Ciudad de los Ángeles A_*",
       "resultados": ""
     },
     {
@@ -1199,98 +1199,98 @@
           ],
           "goles": [
             {
-              "minuto": 43,
-              "jugador": "MARIO CARRETERO DE CIEN",
               "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "jugador": "MARIO CARRETERO DE CIEN",
+              "lado": "local",
+              "minuto": 43,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "jugador": "ADRIÁN SÁNCHEZ GONZÁLEZ",
+              "lado": "visitante",
               "minuto": 20,
-              "jugador": "ADRIÁN SÁNCHEZ GONZÁLEZ",
-              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 34,
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
               "jugador": "ERIK CORDON GARCIA",
-              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "lado": "visitante",
+              "minuto": 34,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "jugador": "IZAN MARTINEZ BALDONADO",
+              "lado": "visitante",
               "minuto": 35,
-              "jugador": "IZAN MARTINEZ BALDONADO",
-              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 49,
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
               "jugador": "ADRIÁN SÁNCHEZ GONZÁLEZ",
-              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "lado": "visitante",
+              "minuto": 49,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 56,
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
               "jugador": "GABRIEL MARTIN LANDA",
-              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "lado": "visitante",
+              "minuto": 56,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 65,
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
               "jugador": "IZAN MARTINEZ BALDONADO",
-              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "lado": "visitante",
+              "minuto": 65,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 68,
-              "jugador": "ARES HERNANDEZ PEREZ",
               "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+              "jugador": "ARES HERNANDEZ PEREZ",
+              "lado": "visitante",
+              "minuto": 68,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             }
           ],
           "tarjetas": [
             {
-              "minuto": 19,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "ABEL BARTOLOMÉ CEJAS",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 19,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 55,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "ADRIAN ORTIZ PEÑA",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 55,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 30,
+              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
               "jugador": "ARES HERNANDEZ PEREZ",
-              "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "lado": "visitante",
+              "minuto": 30,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 61,
-              "jugador": "ADRIÁN SÁNCHEZ GONZÁLEZ",
               "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "jugador": "ADRIÁN SÁNCHEZ GONZÁLEZ",
+              "lado": "visitante",
+              "minuto": 61,
+              "tipo": "amarilla"
             }
           ]
         }
