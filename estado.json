@@ -79,6 +79,21 @@
     },
     {
      "dg": 11,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011114701_00100_0011100932_Fundaci_n_1.png",
+     "g": 6,
+     "gc": 11,
+     "gf": 22,
+     "id": "13613759",
+     "nombre": "Fundacion Leganes C",
+     "nuestro": false,
+     "p": 2,
+     "pj": 11,
+     "pos": 6,
+     "pts": 21
+    },
+    {
+     "dg": 11,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014345715_1ESC_S.D._DEL_POZO.png",
      "g": 6,
@@ -89,23 +104,8 @@
      "nuestro": false,
      "p": 4,
      "pj": 11,
-     "pos": 6,
-     "pts": 19
-    },
-    {
-     "dg": 9,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011114701_00100_0011100932_Fundaci_n_1.png",
-     "g": 5,
-     "gc": 11,
-     "gf": 20,
-     "id": "13613759",
-     "nombre": "Fundacion Leganes C",
-     "nuestro": false,
-     "p": 2,
-     "pj": 10,
      "pos": 7,
-     "pts": 18
+     "pts": 19
     },
     {
      "dg": 9,
@@ -138,17 +138,17 @@
      "pts": 14
     },
     {
-     "dg": 5,
+     "dg": 3,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000098133_escudo-rivas-fc.png",
      "g": 4,
-     "gc": 20,
+     "gc": 22,
      "gf": 25,
      "id": "2739614",
      "nombre": "Rivas Futbol Club B",
      "nuestro": false,
-     "p": 5,
-     "pj": 10,
+     "p": 6,
+     "pj": 11,
      "pos": 10,
      "pts": 13
     },
