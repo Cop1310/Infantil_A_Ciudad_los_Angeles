@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12 12:32",
+  "generado": "2026-12-13 01:55",
   "desde": "2026-12-12",
   "hasta": "2026-12-13",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 12/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *15:00h* - Preferente Infantil Grupo 5\n📌 _Jornada 11_\n📍 Campo: Velilla de San Antonio - PVO. Municipal\n⚽ *(1º)* Velilla A - *(16º)* *_Ciudad de los Ángeles A_*",
@@ -1800,7 +1800,7 @@
   "clasificaciones": [
     {
       "titulo": "Preferente Infantil Grupo 5",
-      "jornada": 10,
+      "jornada": 11,
       "filas": [
         {
           "pos": 1,
@@ -1823,17 +1823,32 @@
           "nombre": "Esc. Mun. Fut. Villarejo A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000038321_GetAttachment.jpg",
-          "pj": 10,
-          "g": 8,
+          "pj": 11,
+          "g": 9,
           "e": 0,
           "p": 2,
-          "gf": 27,
-          "gc": 12,
-          "dg": 15,
-          "pts": 24
+          "gf": 29,
+          "gc": 13,
+          "dg": 16,
+          "pts": 27
         },
         {
           "pos": 3,
+          "id": "1692",
+          "nombre": "Adepo Palomeras A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258054_adepo.png",
+          "pj": 11,
+          "g": 7,
+          "e": 2,
+          "p": 2,
+          "gf": 46,
+          "gc": 13,
+          "dg": 33,
+          "pts": 23
+        },
+        {
+          "pos": 4,
           "id": "1031993",
           "nombre": "Fundacion Rayo Vallecano C",
           "nuestro": false,
@@ -1846,21 +1861,6 @@
           "gc": 13,
           "dg": 6,
           "pts": 21
-        },
-        {
-          "pos": 4,
-          "id": "1692",
-          "nombre": "Adepo Palomeras A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258054_adepo.png",
-          "pj": 10,
-          "g": 6,
-          "e": 2,
-          "p": 2,
-          "gf": 39,
-          "gc": 13,
-          "dg": 26,
-          "pts": 20
         },
         {
           "pos": 5,
@@ -1909,21 +1909,6 @@
         },
         {
           "pos": 8,
-          "id": "1549",
-          "nombre": "Escuela de Futbol Arganda A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040925_EF_Arganda_3526.jpg",
-          "pj": 10,
-          "g": 4,
-          "e": 2,
-          "p": 4,
-          "gf": 23,
-          "gc": 18,
-          "dg": 5,
-          "pts": 14
-        },
-        {
-          "pos": 9,
           "id": "2730",
           "nombre": "Union Deportiva la Poveda A",
           "nuestro": false,
@@ -1935,6 +1920,21 @@
           "gf": 23,
           "gc": 18,
           "dg": 5,
+          "pts": 14
+        },
+        {
+          "pos": 9,
+          "id": "1549",
+          "nombre": "Escuela de Futbol Arganda A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040925_EF_Arganda_3526.jpg",
+          "pj": 11,
+          "g": 4,
+          "e": 2,
+          "p": 5,
+          "gf": 23,
+          "gc": 25,
+          "dg": -2,
           "pts": 14
         },
         {
@@ -1958,13 +1958,13 @@
           "nombre": "Santiago Apóstol Villaverde A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
-          "pj": 10,
+          "pj": 11,
           "g": 4,
           "e": 1,
-          "p": 5,
-          "gf": 17,
-          "gc": 22,
-          "dg": -5,
+          "p": 6,
+          "gf": 18,
+          "gc": 24,
+          "dg": -6,
           "pts": 13
         },
         {

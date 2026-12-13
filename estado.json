@@ -18,19 +18,34 @@
      "pts": 30
     },
     {
-     "dg": 15,
+     "dg": 16,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000038321_GetAttachment.jpg",
-     "g": 8,
-     "gc": 12,
-     "gf": 27,
+     "g": 9,
+     "gc": 13,
+     "gf": 29,
      "id": "526135",
      "nombre": "Esc. Mun. Fut. Villarejo A",
      "nuestro": false,
      "p": 2,
-     "pj": 10,
+     "pj": 11,
      "pos": 2,
-     "pts": 24
+     "pts": 27
+    },
+    {
+     "dg": 33,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258054_adepo.png",
+     "g": 7,
+     "gc": 13,
+     "gf": 46,
+     "id": "1692",
+     "nombre": "Adepo Palomeras A",
+     "nuestro": false,
+     "p": 2,
+     "pj": 11,
+     "pos": 3,
+     "pts": 23
     },
     {
      "dg": 6,
@@ -44,23 +59,8 @@
      "nuestro": false,
      "p": 3,
      "pj": 10,
-     "pos": 3,
-     "pts": 21
-    },
-    {
-     "dg": 26,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258054_adepo.png",
-     "g": 6,
-     "gc": 13,
-     "gf": 39,
-     "id": "1692",
-     "nombre": "Adepo Palomeras A",
-     "nuestro": false,
-     "p": 2,
-     "pj": 10,
      "pos": 4,
-     "pts": 20
+     "pts": 21
     },
     {
      "dg": 15,
@@ -110,21 +110,6 @@
     {
      "dg": 5,
      "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040925_EF_Arganda_3526.jpg",
-     "g": 4,
-     "gc": 18,
-     "gf": 23,
-     "id": "1549",
-     "nombre": "Escuela de Futbol Arganda A",
-     "nuestro": false,
-     "p": 4,
-     "pj": 10,
-     "pos": 8,
-     "pts": 14
-    },
-    {
-     "dg": 5,
-     "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010913564_logo_poveda.jpg",
      "g": 4,
      "gc": 18,
@@ -134,6 +119,21 @@
      "nuestro": false,
      "p": 4,
      "pj": 10,
+     "pos": 8,
+     "pts": 14
+    },
+    {
+     "dg": -2,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040925_EF_Arganda_3526.jpg",
+     "g": 4,
+     "gc": 25,
+     "gf": 23,
+     "id": "1549",
+     "nombre": "Escuela de Futbol Arganda A",
+     "nuestro": false,
+     "p": 5,
+     "pj": 11,
      "pos": 9,
      "pts": 14
     },
@@ -153,17 +153,17 @@
      "pts": 13
     },
     {
-     "dg": -5,
+     "dg": -6,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
      "g": 4,
-     "gc": 22,
-     "gf": 17,
+     "gc": 24,
+     "gf": 18,
      "id": "1031681",
      "nombre": "Santiago Apóstol Villaverde A",
      "nuestro": false,
-     "p": 5,
-     "pj": 10,
+     "p": 6,
+     "pj": 11,
      "pos": 11,
      "pts": 13
     },
@@ -243,7 +243,7 @@
      "pts": 0
     }
    ],
-   "jornada": 10,
+   "jornada": 11,
    "titulo": "Preferente Infantil Grupo 5"
   }
  },
