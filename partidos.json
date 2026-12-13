@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-13 01:55",
+  "generado": "2026-12-13 04:12",
   "desde": "2026-12-12",
   "hasta": "2026-12-13",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 12/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *15:00h* - Preferente Infantil Grupo 5\n📌 _Jornada 11_\n📍 Campo: Velilla de San Antonio - PVO. Municipal\n⚽ *(1º)* Velilla A - *(16º)* *_Ciudad de los Ángeles A_*",
   "resultados_desde": "2026-12-12",
   "resultados_hasta": "2026-12-13",
-  "resultados": "",
+  "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 12/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *15:00h* - Preferente Infantil Grupo 5\n📌 _Jornada 11_\n📍 Campo: Velilla de San Antonio - PVO. Municipal\n🟢 *_Velilla A_* — *4*\n🔴 *_Ciudad de los Ángeles A_* — *0*",
   "sin_partido": [],
   "sin_calendario": [],
   "errores": [],
@@ -247,7 +247,7 @@
     {
       "sabado": "2026-12-12",
       "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 12/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *15:00h* - Preferente Infantil Grupo 5\n📌 _Jornada 11_\n📍 Campo: Velilla de San Antonio - PVO. Municipal\n⚽ *(1º)* Velilla A - *(16º)* *_Ciudad de los Ángeles A_*",
-      "resultados": ""
+      "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 12/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *15:00h* - Preferente Infantil Grupo 5\n📌 _Jornada 11_\n📍 Campo: Velilla de San Antonio - PVO. Municipal\n🟢 *_Velilla A_* — *4*\n🔴 *_Ciudad de los Ángeles A_* — *0*"
     },
     {
       "sabado": "2026-12-19",
@@ -1296,7 +1296,23 @@
     },
     {
       "sabado": "2026-12-12",
-      "partidos": []
+      "partidos": [
+        {
+          "fecha": "2026-12-12",
+          "grupo": "Preferente Infantil Grupo 5",
+          "jornada": 11,
+          "local": "Velilla A",
+          "visitante": "Ciudad de los Ángeles A",
+          "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011583701_6A3C328C_DFD7_4844_9D17_14ACE9D1611A.jpeg",
+          "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
+          "resultado": [
+            4,
+            0
+          ],
+          "goles": [],
+          "tarjetas": []
+        }
+      ]
     },
     {
       "sabado": "2026-12-19",
@@ -1808,14 +1824,14 @@
           "nombre": "Velilla A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011583701_6A3C328C_DFD7_4844_9D17_14ACE9D1611A.jpeg",
-          "pj": 10,
-          "g": 10,
+          "pj": 11,
+          "g": 11,
           "e": 0,
           "p": 0,
-          "gf": 33,
+          "gf": 37,
           "gc": 4,
-          "dg": 29,
-          "pts": 30
+          "dg": 33,
+          "pts": 33
         },
         {
           "pos": 2,
@@ -1849,47 +1865,47 @@
         },
         {
           "pos": 4,
-          "id": "1031993",
-          "nombre": "Fundacion Rayo Vallecano C",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011206462_fundacion_esc.jpg",
-          "pj": 10,
-          "g": 7,
-          "e": 0,
-          "p": 3,
-          "gf": 19,
-          "gc": 13,
-          "dg": 6,
-          "pts": 21
-        },
-        {
-          "pos": 5,
-          "id": "846631",
-          "nombre": "Club Seccion Deportiva del Pozo A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014345715_1ESC_S.D._DEL_POZO.png",
-          "pj": 10,
-          "g": 6,
-          "e": 1,
-          "p": 3,
-          "gf": 30,
-          "gc": 15,
-          "dg": 15,
-          "pts": 19
-        },
-        {
-          "pos": 6,
           "id": "886326",
           "nombre": "Racing de Villaverde A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
-          "pj": 10,
-          "g": 6,
+          "pj": 11,
+          "g": 7,
           "e": 1,
           "p": 3,
-          "gf": 29,
+          "gf": 32,
+          "gc": 18,
+          "dg": 14,
+          "pts": 22
+        },
+        {
+          "pos": 5,
+          "id": "1031993",
+          "nombre": "Fundacion Rayo Vallecano C",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011206462_fundacion_esc.jpg",
+          "pj": 11,
+          "g": 7,
+          "e": 0,
+          "p": 4,
+          "gf": 21,
           "gc": 16,
-          "dg": 13,
+          "dg": 5,
+          "pts": 21
+        },
+        {
+          "pos": 6,
+          "id": "846631",
+          "nombre": "Club Seccion Deportiva del Pozo A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014345715_1ESC_S.D._DEL_POZO.png",
+          "pj": 11,
+          "g": 6,
+          "e": 1,
+          "p": 4,
+          "gf": 31,
+          "gc": 20,
+          "dg": 11,
           "pts": 19
         },
         {
@@ -1913,14 +1929,14 @@
           "nombre": "Union Deportiva la Poveda A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010913564_logo_poveda.jpg",
-          "pj": 10,
-          "g": 4,
+          "pj": 11,
+          "g": 5,
           "e": 2,
           "p": 4,
-          "gf": 23,
-          "gc": 18,
-          "dg": 5,
-          "pts": 14
+          "gf": 28,
+          "gc": 19,
+          "dg": 9,
+          "pts": 17
         },
         {
           "pos": 9,
@@ -1984,6 +2000,21 @@
         },
         {
           "pos": 13,
+          "id": "1094",
+          "nombre": "Ad A.Toledo Olivos A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012153463_ESCUDO_ADA_TOLEDO__2_.jpg",
+          "pj": 11,
+          "g": 3,
+          "e": 0,
+          "p": 8,
+          "gf": 17,
+          "gc": 36,
+          "dg": -19,
+          "pts": 9
+        },
+        {
+          "pos": 14,
           "id": "2786",
           "nombre": "Udmelidaolimpia - Madrid City Vallecas A",
           "nuestro": false,
@@ -1998,33 +2029,18 @@
           "pts": 7
         },
         {
-          "pos": 14,
-          "id": "1094",
-          "nombre": "Ad A.Toledo Olivos A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012153463_ESCUDO_ADA_TOLEDO__2_.jpg",
-          "pj": 10,
-          "g": 2,
-          "e": 0,
-          "p": 8,
-          "gf": 13,
-          "gc": 35,
-          "dg": -22,
-          "pts": 6
-        },
-        {
           "pos": 15,
           "id": "15704127",
           "nombre": "Stella Maris la Gavia A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014277134_LOGO_SMLG___OK__1_.png",
-          "pj": 10,
+          "pj": 11,
           "g": 1,
           "e": 0,
-          "p": 9,
-          "gf": 10,
-          "gc": 46,
-          "dg": -36,
+          "p": 10,
+          "gf": 11,
+          "gc": 50,
+          "dg": -39,
           "pts": 3
         },
         {
@@ -2033,13 +2049,13 @@
           "nombre": "Ciudad de los Ángeles A",
           "nuestro": true,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
-          "pj": 10,
+          "pj": 11,
           "g": 0,
           "e": 0,
-          "p": 10,
+          "p": 11,
           "gf": 13,
-          "gc": 61,
-          "dg": -48,
+          "gc": 65,
+          "dg": -52,
           "pts": 0
         }
       ],
