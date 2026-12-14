@@ -123,6 +123,21 @@
      "pts": 17
     },
     {
+     "dg": 13,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012187655_ESCUDO_modified.png",
+     "g": 5,
+     "gc": 30,
+     "gf": 43,
+     "id": "6238195",
+     "nombre": "Inter Promesas B",
+     "nuestro": false,
+     "p": 6,
+     "pj": 11,
+     "pos": 9,
+     "pts": 15
+    },
+    {
      "dg": -2,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040925_EF_Arganda_3526.jpg",
@@ -134,7 +149,7 @@
      "nuestro": false,
      "p": 5,
      "pj": 11,
-     "pos": 9,
+     "pos": 10,
      "pts": 14
     },
     {
@@ -149,7 +164,7 @@
      "nuestro": false,
      "p": 6,
      "pj": 11,
-     "pos": 10,
+     "pos": 11,
      "pts": 13
     },
     {
@@ -164,23 +179,8 @@
      "nuestro": false,
      "p": 6,
      "pj": 11,
-     "pos": 11,
-     "pts": 13
-    },
-    {
-     "dg": 2,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012187655_ESCUDO_modified.png",
-     "g": 4,
-     "gc": 30,
-     "gf": 32,
-     "id": "6238195",
-     "nombre": "Inter Promesas B",
-     "nuestro": false,
-     "p": 6,
-     "pj": 10,
      "pos": 12,
-     "pts": 12
+     "pts": 13
     },
     {
      "dg": -19,
@@ -198,17 +198,17 @@
      "pts": 9
     },
     {
-     "dg": -19,
+     "dg": -30,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012219483_navbarApp.png",
      "g": 2,
-     "gc": 31,
+     "gc": 42,
      "gf": 12,
      "id": "2786",
      "nombre": "Udmelidaolimpia - Madrid City Vallecas A",
      "nuestro": false,
-     "p": 7,
-     "pj": 10,
+     "p": 8,
+     "pj": 11,
      "pos": 14,
      "pts": 7
     },
@@ -1335,7 +1335,7 @@
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011206462_fundacion_esc.jpg",
    "fecha": "2026-12-19",
    "grupo": "Preferente Infantil Grupo 5",
-   "hora": null,
+   "hora": "12:00",
    "jornada": 12,
    "local": [
     "13538235",
