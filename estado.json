@@ -254,9 +254,9 @@
   "hechas": {},
   "proximas": {
    "https://www.elbalondemadrid.es/competicion/26737819/grupo/26737824/jornadas": {
-    "actual": 11,
+    "actual": 12,
     "cursor": null,
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-14",
     "total": 30
    }
   },
@@ -1341,7 +1341,10 @@
     "13538235",
     "C.D. CIUDAD LOS ANGELES 'A'"
    ],
-   "pos": null,
+   "pos": [
+    16,
+    5
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737819/grupo/26737824/jornadas",
    "visitante": [
