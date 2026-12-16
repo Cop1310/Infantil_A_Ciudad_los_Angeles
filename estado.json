@@ -1307,6 +1307,40 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011583701_6A3C328C_DFD7_4844_9D17_14ACE9D1611A.jpeg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2026-12-12",
+   "goles": [
+    {
+     "equipo": "U.D. VELILLA 'A'",
+     "jugador": "ABDELLAH ZAIDI BEN-SELLAM-KEBKOUI",
+     "lado": "local",
+     "minuto": 4,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "U.D. VELILLA 'A'",
+     "jugador": "GABRIEL GIL RAMOS",
+     "lado": "local",
+     "minuto": 16,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "U.D. VELILLA 'A'",
+     "jugador": "ABDELLAH ZAIDI BEN-SELLAM-KEBKOUI",
+     "lado": "local",
+     "minuto": 19,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "U.D. VELILLA 'A'",
+     "jugador": "GABRIEL GIL RAMOS",
+     "lado": "local",
+     "minuto": 23,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Preferente Infantil Grupo 5",
    "hora": "15:00",
    "jornada": 11,
@@ -1322,6 +1356,7 @@
     4,
     0
    ],
+   "tarjetas": [],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737819/grupo/26737824/jornadas",
    "visitante": [
     "13538235",
