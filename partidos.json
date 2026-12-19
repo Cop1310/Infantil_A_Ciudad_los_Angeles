@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19 11:33",
+  "generado": "2026-12-19 15:52",
   "desde": "2026-12-19",
   "hasta": "2026-12-20",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *12:00h* - Preferente Infantil Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(16º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C",
@@ -1872,14 +1872,14 @@
           "nombre": "Esc. Mun. Fut. Villarejo A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000038321_GetAttachment.jpg",
-          "pj": 11,
-          "g": 9,
+          "pj": 12,
+          "g": 10,
           "e": 0,
           "p": 2,
-          "gf": 29,
-          "gc": 13,
-          "dg": 16,
-          "pts": 27
+          "gf": 31,
+          "gc": 14,
+          "dg": 17,
+          "pts": 30
         },
         {
           "pos": 3,
@@ -1977,13 +1977,13 @@
           "nombre": "Inter Promesas B",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012187655_ESCUDO_modified.png",
-          "pj": 11,
+          "pj": 12,
           "g": 5,
           "e": 0,
-          "p": 6,
-          "gf": 43,
-          "gc": 30,
-          "dg": 13,
+          "p": 7,
+          "gf": 44,
+          "gc": 32,
+          "dg": 12,
           "pts": 15
         },
         {

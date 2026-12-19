@@ -18,19 +18,19 @@
      "pts": 33
     },
     {
-     "dg": 16,
+     "dg": 17,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000038321_GetAttachment.jpg",
-     "g": 9,
-     "gc": 13,
-     "gf": 29,
+     "g": 10,
+     "gc": 14,
+     "gf": 31,
      "id": "526135",
      "nombre": "Esc. Mun. Fut. Villarejo A",
      "nuestro": false,
      "p": 2,
-     "pj": 11,
+     "pj": 12,
      "pos": 2,
-     "pts": 27
+     "pts": 30
     },
     {
      "dg": 16,
@@ -123,17 +123,17 @@
      "pts": 17
     },
     {
-     "dg": 13,
+     "dg": 12,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012187655_ESCUDO_modified.png",
      "g": 5,
-     "gc": 30,
-     "gf": 43,
+     "gc": 32,
+     "gf": 44,
      "id": "6238195",
      "nombre": "Inter Promesas B",
      "nuestro": false,
-     "p": 6,
-     "pj": 11,
+     "p": 7,
+     "pj": 12,
      "pos": 9,
      "pts": 15
     },
