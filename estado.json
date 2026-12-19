@@ -4,18 +4,18 @@
    "filas": [
     {
      "dg": 33,
-     "e": 0,
+     "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011583701_6A3C328C_DFD7_4844_9D17_14ACE9D1611A.jpeg",
      "g": 11,
-     "gc": 4,
-     "gf": 37,
+     "gc": 5,
+     "gf": 38,
      "id": "17202267",
      "nombre": "Velilla A",
      "nuestro": false,
      "p": 0,
-     "pj": 11,
+     "pj": 12,
      "pos": 1,
-     "pts": 33
+     "pts": 34
     },
     {
      "dg": 17,
@@ -33,6 +33,36 @@
      "pts": 30
     },
     {
+     "dg": 15,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
+     "g": 8,
+     "gc": 20,
+     "gf": 35,
+     "id": "886326",
+     "nombre": "Racing de Villaverde A",
+     "nuestro": false,
+     "p": 3,
+     "pj": 12,
+     "pos": 3,
+     "pts": 25
+    },
+    {
+     "dg": 33,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258054_adepo.png",
+     "g": 7,
+     "gc": 14,
+     "gf": 47,
+     "id": "1692",
+     "nombre": "Adepo Palomeras A",
+     "nuestro": false,
+     "p": 2,
+     "pj": 12,
+     "pos": 4,
+     "pts": 24
+    },
+    {
      "dg": 16,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011114701_00100_0011100932_Fundaci_n_1.png",
@@ -44,53 +74,23 @@
      "nuestro": false,
      "p": 2,
      "pj": 12,
-     "pos": 3,
+     "pos": 5,
      "pts": 24
     },
     {
-     "dg": 33,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258054_adepo.png",
-     "g": 7,
-     "gc": 13,
-     "gf": 46,
-     "id": "1692",
-     "nombre": "Adepo Palomeras A",
-     "nuestro": false,
-     "p": 2,
-     "pj": 11,
-     "pos": 4,
-     "pts": 23
-    },
-    {
-     "dg": 14,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
-     "g": 7,
-     "gc": 18,
-     "gf": 32,
-     "id": "886326",
-     "nombre": "Racing de Villaverde A",
-     "nuestro": false,
-     "p": 3,
-     "pj": 11,
-     "pos": 5,
-     "pts": 22
-    },
-    {
-     "dg": 5,
+     "dg": 12,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011206462_fundacion_esc.jpg",
-     "g": 7,
+     "g": 8,
      "gc": 16,
-     "gf": 21,
+     "gf": 28,
      "id": "1031993",
      "nombre": "Fundacion Rayo Vallecano C",
      "nuestro": false,
      "p": 4,
-     "pj": 11,
+     "pj": 12,
      "pos": 6,
-     "pts": 21
+     "pts": 24
     },
     {
      "dg": 11,
@@ -108,17 +108,17 @@
      "pts": 19
     },
     {
-     "dg": 9,
+     "dg": 8,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010913564_logo_poveda.jpg",
      "g": 5,
-     "gc": 19,
-     "gf": 28,
+     "gc": 22,
+     "gf": 30,
      "id": "2730",
      "nombre": "Union Deportiva la Poveda A",
      "nuestro": false,
-     "p": 4,
-     "pj": 11,
+     "p": 5,
+     "pj": 12,
      "pos": 8,
      "pts": 17
     },
@@ -183,32 +183,32 @@
      "pts": 13
     },
     {
-     "dg": -19,
+     "dg": -18,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012153463_ESCUDO_ADA_TOLEDO__2_.jpg",
-     "g": 3,
-     "gc": 36,
-     "gf": 17,
+     "g": 4,
+     "gc": 38,
+     "gf": 20,
      "id": "1094",
      "nombre": "Ad A.Toledo Olivos A",
      "nuestro": false,
      "p": 8,
-     "pj": 11,
+     "pj": 12,
      "pos": 13,
-     "pts": 9
+     "pts": 12
     },
     {
-     "dg": -30,
+     "dg": -31,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012219483_navbarApp.png",
      "g": 2,
-     "gc": 42,
-     "gf": 12,
+     "gc": 45,
+     "gf": 14,
      "id": "2786",
      "nombre": "Udmelidaolimpia - Madrid City Vallecas A",
      "nuestro": false,
-     "p": 8,
-     "pj": 11,
+     "p": 9,
+     "pj": 12,
      "pos": 14,
      "pts": 7
     },
@@ -228,17 +228,17 @@
      "pts": 3
     },
     {
-     "dg": -52,
+     "dg": -59,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
      "g": 0,
-     "gc": 65,
+     "gc": 72,
      "gf": 13,
      "id": "13538235",
      "nombre": "Ciudad de los Ángeles A",
      "nuestro": true,
-     "p": 11,
-     "pj": 11,
+     "p": 12,
+     "pj": 12,
      "pos": 16,
      "pts": 0
     }
@@ -1380,7 +1380,10 @@
     16,
     5
    ],
-   "resultado": null,
+   "resultado": [
+    0,
+    7
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737819/grupo/26737824/jornadas",
    "visitante": [
     "1031993",
