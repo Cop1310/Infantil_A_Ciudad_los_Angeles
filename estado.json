@@ -123,6 +123,21 @@
      "pts": 17
     },
     {
+     "dg": 4,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000098133_escudo-rivas-fc.png",
+     "g": 5,
+     "gc": 24,
+     "gf": 28,
+     "id": "2739614",
+     "nombre": "Rivas Futbol Club B",
+     "nuestro": false,
+     "p": 6,
+     "pj": 12,
+     "pos": 9,
+     "pts": 16
+    },
+    {
      "dg": 12,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012187655_ESCUDO_modified.png",
@@ -134,38 +149,23 @@
      "nuestro": false,
      "p": 7,
      "pj": 12,
-     "pos": 9,
+     "pos": 10,
      "pts": 15
     },
     {
-     "dg": -2,
+     "dg": -3,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040925_EF_Arganda_3526.jpg",
      "g": 4,
-     "gc": 25,
-     "gf": 23,
+     "gc": 28,
+     "gf": 25,
      "id": "1549",
      "nombre": "Escuela de Futbol Arganda A",
      "nuestro": false,
-     "p": 5,
-     "pj": 11,
-     "pos": 10,
-     "pts": 14
-    },
-    {
-     "dg": 3,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000098133_escudo-rivas-fc.png",
-     "g": 4,
-     "gc": 22,
-     "gf": 25,
-     "id": "2739614",
-     "nombre": "Rivas Futbol Club B",
-     "nuestro": false,
      "p": 6,
-     "pj": 11,
+     "pj": 12,
      "pos": 11,
-     "pts": 13
+     "pts": 14
     },
     {
      "dg": -6,
