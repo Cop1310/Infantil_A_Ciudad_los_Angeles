@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-20 16:52",
+  "generado": "2026-12-20 20:14",
   "desde": "2026-12-19",
   "hasta": "2026-12-20",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *12:00h* - Preferente Infantil Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(16º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C",
   "resultados_desde": "2026-12-19",
   "resultados_hasta": "2026-12-20",
-  "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *12:00h* - Preferente Infantil Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n🔴 *_Ciudad de los Ángeles A_* — *0*\n🟢 *_Fundacion Rayo Vallecano C_* — *7*",
+  "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *12:00h* - Preferente Infantil Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n🔴 *_Ciudad de los Ángeles A_* — *0*\n🟢 *_Fundacion Rayo Vallecano C_* — *7*\n⚽ 5' LUDWING NICOLAS ESPINOZA PALACIOS\n⚽ 8' ENZO AGUILA RODRIGUEZ\n⚽ 29' ALESSIO GARCIA\n⚽ 32' LUDWING NICOLAS ESPINOZA PALACIOS\n⚽ 41' ASIER RUIZ GILABERT\n⚽ 55' ROMEO DE HOYOS ROZAS\n⚽ 68' ROMEO DE HOYOS ROZAS",
   "sin_partido": [],
   "sin_calendario": [],
   "errores": [],
@@ -252,7 +252,7 @@
     {
       "sabado": "2026-12-19",
       "partidos": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *12:00h* - Preferente Infantil Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(16º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C",
-      "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *12:00h* - Preferente Infantil Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n🔴 *_Ciudad de los Ángeles A_* — *0*\n🟢 *_Fundacion Rayo Vallecano C_* — *7*"
+      "resultados": "━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *12:00h* - Preferente Infantil Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n🔴 *_Ciudad de los Ángeles A_* — *0*\n🟢 *_Fundacion Rayo Vallecano C_* — *7*\n⚽ 5' LUDWING NICOLAS ESPINOZA PALACIOS\n⚽ 8' ENZO AGUILA RODRIGUEZ\n⚽ 29' ALESSIO GARCIA\n⚽ 32' LUDWING NICOLAS ESPINOZA PALACIOS\n⚽ 41' ASIER RUIZ GILABERT\n⚽ 55' ROMEO DE HOYOS ROZAS\n⚽ 68' ROMEO DE HOYOS ROZAS"
     },
     {
       "sabado": "2027-01-16",
@@ -1362,7 +1362,64 @@
             0,
             7
           ],
-          "goles": [],
+          "goles": [
+            {
+              "minuto": 5,
+              "jugador": "LUDWING NICOLAS ESPINOZA PALACIOS",
+              "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 8,
+              "jugador": "ENZO AGUILA RODRIGUEZ",
+              "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 29,
+              "jugador": "ALESSIO GARCIA",
+              "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 32,
+              "jugador": "LUDWING NICOLAS ESPINOZA PALACIOS",
+              "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 41,
+              "jugador": "ASIER RUIZ GILABERT",
+              "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 55,
+              "jugador": "ROMEO DE HOYOS ROZAS",
+              "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 68,
+              "jugador": "ROMEO DE HOYOS ROZAS",
+              "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            }
+          ],
           "tarjetas": []
         }
       ]
@@ -1963,14 +2020,14 @@
           "nombre": "Club Seccion Deportiva del Pozo A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014345715_1ESC_S.D._DEL_POZO.png",
-          "pj": 11,
-          "g": 6,
+          "pj": 12,
+          "g": 7,
           "e": 1,
           "p": 4,
-          "gf": 31,
+          "gf": 34,
           "gc": 20,
-          "dg": 11,
-          "pts": 19
+          "dg": 14,
+          "pts": 22
         },
         {
           "pos": 8,
@@ -2038,13 +2095,13 @@
           "nombre": "Santiago Apóstol Villaverde A",
           "nuestro": false,
           "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
-          "pj": 11,
+          "pj": 12,
           "g": 4,
           "e": 1,
-          "p": 6,
+          "p": 7,
           "gf": 18,
-          "gc": 24,
-          "dg": -6,
+          "gc": 27,
+          "dg": -9,
           "pts": 13
         },
         {

@@ -93,19 +93,19 @@
      "pts": 24
     },
     {
-     "dg": 11,
+     "dg": 14,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014345715_1ESC_S.D._DEL_POZO.png",
-     "g": 6,
+     "g": 7,
      "gc": 20,
-     "gf": 31,
+     "gf": 34,
      "id": "846631",
      "nombre": "Club Seccion Deportiva del Pozo A",
      "nuestro": false,
      "p": 4,
-     "pj": 11,
+     "pj": 12,
      "pos": 7,
-     "pts": 19
+     "pts": 22
     },
     {
      "dg": 8,
@@ -168,17 +168,17 @@
      "pts": 14
     },
     {
-     "dg": -6,
+     "dg": -9,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
      "g": 4,
-     "gc": 24,
+     "gc": 27,
      "gf": 18,
      "id": "1031681",
      "nombre": "Santiago Apóstol Villaverde A",
      "nuestro": false,
-     "p": 6,
-     "pj": 11,
+     "p": 7,
+     "pj": 12,
      "pos": 12,
      "pts": 13
     },
@@ -1369,6 +1369,64 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011206462_fundacion_esc.jpg",
    "fecha": "2026-12-19",
+   "goles": [
+    {
+     "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+     "jugador": "LUDWING NICOLAS ESPINOZA PALACIOS",
+     "lado": "visitante",
+     "minuto": 5,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+     "jugador": "ENZO AGUILA RODRIGUEZ",
+     "lado": "visitante",
+     "minuto": 8,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+     "jugador": "ALESSIO GARCIA",
+     "lado": "visitante",
+     "minuto": 29,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+     "jugador": "LUDWING NICOLAS ESPINOZA PALACIOS",
+     "lado": "visitante",
+     "minuto": 32,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+     "jugador": "ASIER RUIZ GILABERT",
+     "lado": "visitante",
+     "minuto": 41,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+     "jugador": "ROMEO DE HOYOS ROZAS",
+     "lado": "visitante",
+     "minuto": 55,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "S.A.D. FUNDACION RAYO VALLECANO 'C'",
+     "jugador": "ROMEO DE HOYOS ROZAS",
+     "lado": "visitante",
+     "minuto": 68,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Preferente Infantil Grupo 5",
    "hora": "12:00",
    "jornada": 12,
@@ -1384,6 +1442,7 @@
     0,
     7
    ],
+   "tarjetas": [],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737819/grupo/26737824/jornadas",
    "visitante": [
     "1031993",
