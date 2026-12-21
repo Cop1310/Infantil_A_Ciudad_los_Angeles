@@ -254,9 +254,9 @@
   "hechas": {},
   "proximas": {
    "https://www.elbalondemadrid.es/competicion/26737819/grupo/26737824/jornadas": {
-    "actual": 12,
+    "actual": 13,
     "cursor": null,
-    "fecha": "2026-12-20",
+    "fecha": "2026-12-21",
     "total": 30
    }
   },
@@ -1462,7 +1462,10 @@
     "2730",
     "UNION DEPORTIVA LA POVEDA 'A'"
    ],
-   "pos": null,
+   "pos": [
+    8,
+    16
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737819/grupo/26737824/jornadas",
    "visitante": [
